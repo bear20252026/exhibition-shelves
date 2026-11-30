@@ -124,33 +124,33 @@
 123,paper:text-grow,Text Grow,玩 / Play,play,text-grow,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/text-grow/,Paper 原分类：widget；按“用户主要动作”重判。
 124,frontier7:timber-tower,TIMBER TOWER,玩 / Play,play,timber-tower/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/timber-tower/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
 125,games:titan-6x6,titan-6x6,玩 / Play,play,titan-6x6,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/titan-6x6/,按 Games 合集内实际体验分架。
-126,games:walking-block,Walking Block,玩 / Play,play,walking-block,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/walking-block/,
-127,paper:wizard-chess,Wizard Chess,玩 / Play,play,wizard-chess,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/wizard-chess/,Paper 原分类：play；按“用户主要动作”重判。
-128,paper:yarn-world,Yarn World,玩 / Play,play,yarn-world,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/yarn-world/,Paper 原分类：play；按“用户主要动作”重判。
-129,games:emberduel,余烬牌局,玩 / Play,games,emberduel,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/emberduel,
-130,paper:carrot-defense,保卫萝卜 · Carrot Defense,玩 / Play,play,carrot-defense,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/carrot-defense/,Paper 原分类：play；按“用户主要动作”重判。
-131,paper:huarongdao,华容道 · Klotski,玩 / Play,play,huarongdao,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/huarongdao/,Paper 原分类：play；按“用户主要动作”重判。
-132,games:faraway-game,远方,玩 / Play,play,faraway-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/faraway-game/,
-133,paper:ai-talk-radio,AI Talk Radio,做 / Tool,tool,ai-talk-radio,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/ai-talk-radio/,Paper 原分类：widget；按“用户主要动作”重判。
-134,paper:alphaqubit,AlphaQubit,做 / Tool,tool,alphaqubit,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/alphaqubit/,Paper 原分类：data；按“用户主要动作”重判。
-135,paper:amara-dashboard,Amara,做 / Tool,tool,amara-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/amara-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-136,paper:aquarium-toggle,Aquarium Toggle,做 / Tool,tool,aquarium-toggle,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/aquarium-toggle/,Paper 原分类：widget；按“用户主要动作”重判。
-137,paper:audio-storybooks,Audio Storybooks,做 / Tool,tool,audio-storybooks,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/audio-storybooks/,Paper 原分类：page；按“用户主要动作”重判。
-138,paper:client-dashboard,Client Dashboard,做 / Tool,tool,client-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/client-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-139,games:facade-crafter,facade-crafter,做 / Tool,tool,facade-crafter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/facade-crafter/,店面生成器，主动作是“做”不是“玩”。
-140,paper:finance-dashboard,Finance Dashboard,做 / Tool,tool,finance-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/finance-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-141,paper:interactive-data-dashboard,Folio — Data Dashboard,做 / Tool,tool,interactive-data-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/interactive-data-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-142,paper:heart-lab,heart lab,做 / Tool,tool,heart-lab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/heart-lab/,Paper 原分类：widget；按“用户主要动作”重判。
-143,paper:night-dial,Night Dial,做 / Tool,tool,night-dial,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/night-dial/,Paper 原分类：widget；按“用户主要动作”重判。
-144,paper:orbend-dashboard,Orbend,做 / Tool,tool,orbend-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/orbend-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-145,paper:paper-widgets,Paper Widgets,做 / Tool,tool,paper-widgets,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/paper-widgets/,Paper 原分类：widget；按“用户主要动作”重判。
-146,paper:pip-login,Pip Login,做 / Tool,tool,pip-login,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/pip-login/,Paper 原分类：widget；按“用户主要动作”重判。
-147,ricoui:ricoui-blocks,RicoUI Blocks,做 / Tool,ricoui-blocks,ricoui-blocks,ricocc,shelf,shelf,0,2026-11-13,https://github.com/ricocc/ricoui-blocks,新加入：外部 MIT 组件库，按工具收架。
-148,paper:rollbank-dashboard,RollBank Dashboard,做 / Tool,tool,rollbank-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/rollbank-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-149,paper:expense-receipts-analytics,Shoebox — Spend Audit,做 / Tool,tool,expense-receipts-analytics,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/expense-receipts-analytics/,Paper 原分类：data；按“用户主要动作”重判。
-150,paper:room-style-visualizer,Space Lift — Room Visualizer,做 / Tool,tool,room-style-visualizer,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/room-style-visualizer/,Paper 原分类：object；按“用户主要动作”重判。
-151,paper:sundrel-metrics,Sundrel Metrics,做 / Tool,tool,sundrel-metrics,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/sundrel-metrics/,Paper 原分类：data；按“用户主要动作”重判。
-152,paper:video-to-game,Video to Game,做 / Tool,tool,video-to-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/tool/video-to-game/,
+126,paper:video-to-game,Video to Game,玩 / Play,play,video-to-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/video-to-game/,
+127,games:walking-block,Walking Block,玩 / Play,play,walking-block,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/walking-block/,
+128,paper:wizard-chess,Wizard Chess,玩 / Play,play,wizard-chess,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/wizard-chess/,Paper 原分类：play；按“用户主要动作”重判。
+129,paper:yarn-world,Yarn World,玩 / Play,play,yarn-world,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/yarn-world/,Paper 原分类：play；按“用户主要动作”重判。
+130,games:emberduel,余烬牌局,玩 / Play,games,emberduel,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/emberduel,
+131,paper:carrot-defense,保卫萝卜 · Carrot Defense,玩 / Play,play,carrot-defense,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/carrot-defense/,Paper 原分类：play；按“用户主要动作”重判。
+132,paper:huarongdao,华容道 · Klotski,玩 / Play,play,huarongdao,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/huarongdao/,Paper 原分类：play；按“用户主要动作”重判。
+133,games:faraway-game,远方,玩 / Play,play,faraway-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/faraway-game/,
+134,paper:ai-talk-radio,AI Talk Radio,做 / Tool,tool,ai-talk-radio,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/ai-talk-radio/,Paper 原分类：widget；按“用户主要动作”重判。
+135,paper:alphaqubit,AlphaQubit,做 / Tool,tool,alphaqubit,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/alphaqubit/,Paper 原分类：data；按“用户主要动作”重判。
+136,paper:amara-dashboard,Amara,做 / Tool,tool,amara-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/amara-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+137,paper:aquarium-toggle,Aquarium Toggle,做 / Tool,tool,aquarium-toggle,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/aquarium-toggle/,Paper 原分类：widget；按“用户主要动作”重判。
+138,paper:audio-storybooks,Audio Storybooks,做 / Tool,tool,audio-storybooks,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/audio-storybooks/,Paper 原分类：page；按“用户主要动作”重判。
+139,paper:client-dashboard,Client Dashboard,做 / Tool,tool,client-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/client-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+140,games:facade-crafter,facade-crafter,做 / Tool,tool,facade-crafter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/facade-crafter/,店面生成器，主动作是“做”不是“玩”。
+141,paper:finance-dashboard,Finance Dashboard,做 / Tool,tool,finance-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/finance-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+142,paper:interactive-data-dashboard,Folio — Data Dashboard,做 / Tool,tool,interactive-data-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/interactive-data-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+143,paper:heart-lab,heart lab,做 / Tool,tool,heart-lab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/heart-lab/,Paper 原分类：widget；按“用户主要动作”重判。
+144,paper:night-dial,Night Dial,做 / Tool,tool,night-dial,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/night-dial/,Paper 原分类：widget；按“用户主要动作”重判。
+145,paper:orbend-dashboard,Orbend,做 / Tool,tool,orbend-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/orbend-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+146,paper:paper-widgets,Paper Widgets,做 / Tool,tool,paper-widgets,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/paper-widgets/,Paper 原分类：widget；按“用户主要动作”重判。
+147,paper:pip-login,Pip Login,做 / Tool,tool,pip-login,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/pip-login/,Paper 原分类：widget；按“用户主要动作”重判。
+148,ricoui:ricoui-blocks,RicoUI Blocks,做 / Tool,ricoui-blocks,ricoui-blocks,ricocc,shelf,shelf,0,2026-11-13,https://github.com/ricocc/ricoui-blocks,新加入：外部 MIT 组件库，按工具收架。
+149,paper:rollbank-dashboard,RollBank Dashboard,做 / Tool,tool,rollbank-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/rollbank-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+150,paper:expense-receipts-analytics,Shoebox — Spend Audit,做 / Tool,tool,expense-receipts-analytics,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/expense-receipts-analytics/,Paper 原分类：data；按“用户主要动作”重判。
+151,paper:room-style-visualizer,Space Lift — Room Visualizer,做 / Tool,tool,room-style-visualizer,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/room-style-visualizer/,Paper 原分类：object；按“用户主要动作”重判。
+152,paper:sundrel-metrics,Sundrel Metrics,做 / Tool,tool,sundrel-metrics,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/sundrel-metrics/,Paper 原分类：data；按“用户主要动作”重判。
 153,paper:building-configurator-threejs,VolumeCraft — Parametric Building Configurator,做 / Tool,tool,building-configurator-threejs,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/building-configurator-threejs/,Paper 原分类：object；按“用户主要动作”重判。
 154,paper:wechat-login,WeChat Login,做 / Tool,tool,wechat-login,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/wechat-login/,Paper 原分类：widget；按“用户主要动作”重判。
 155,paper:wetrust-console,WeTrust Console,做 / Tool,tool,wetrust-console,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/wetrust-console/,Paper 原分类：data；按“用户主要动作”重判。

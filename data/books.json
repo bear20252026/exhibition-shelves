@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:39:18+08:00",
+  "generated": "2026-11-30T18:25:45+08:00",
   "owner": "bear20252026",
   "counts": {
     "total": 162,
@@ -11,8 +11,8 @@
     "reference": 1,
     "categories": 4,
     "看 / Visual": 90,
-    "玩 / Play": 42,
-    "做 / Tool": 28,
+    "玩 / Play": 43,
+    "做 / Tool": 27,
     "查 / Data": 2
   },
   "palette": {
@@ -1766,7 +1766,7 @@
     {
       "id": "paper:video-to-game",
       "title": "Video to Game",
-      "category": "做 / Tool",
+      "category": "玩 / Play",
       "subcategory": "作品",
       "lang": "",
       "desc": "Lovis Odin",
