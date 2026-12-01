@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-30T18:25:45+08:00",
+  "generated": "2026-11-30T17:25:31-08:00",
   "owner": "bear20252026",
   "counts": {
-    "total": 162,
+    "total": 161,
     "own": 138,
     "references": 1,
     "shelf": 22,
-    "workshop": 24,
+    "workshop": 23,
     "offline": 0,
     "reference": 1,
     "categories": 4,
-    "看 / Visual": 90,
+    "看 / Visual": 89,
     "玩 / Play": 43,
     "做 / Tool": 27,
     "查 / Data": 2
@@ -475,17 +475,6 @@
       "lang": "",
       "desc": "A witch's dormitory in golden-hour light: a lived-in room, a desk, a field journal and a portrait that follows.",
       "tags": "React；CSS；interior",
-      "color": "#96548A",
-      "emoji": "🟪"
-    },
-    {
-      "id": "paper:dormitory-restored",
-      "title": "The Dormitory — Restored",
-      "category": "看 / Visual",
-      "subcategory": "作品",
-      "lang": "",
-      "desc": "The illustrated cut of the Aetherwick dormitory: Elara and her white owl in golden light, a field journal and a companion panel, with atmosphere, sound and photo mode.",
-      "tags": "React；Vite；illustration",
       "color": "#96548A",
       "emoji": "🟪"
     },
