@@ -30,10 +30,17 @@ if _SD.exists():
 SUBDOMAIN_ALIASES = {
     'day-in-day-in': 'zoom1',
 }
+# 这几件是带 basePath 的静态导出(资源全写成 /<作品>/...)，搬到子域名根会全 404，
+# 因此继续走总站路径入口。
+PATH_ONLY = {
+    'codevember-2026': 'https://cloudbear.cloud/codevember-2026/',
+}
 for _b in BOOKS:
     _name = _b['id'].split(':', 1)[-1]
     _host = SUBDOMAIN_ALIASES.get(_name, _name)
-    if _host in SUBDOMAINS:
+    if _name in PATH_ONLY:
+        _b['url'] = PATH_ONLY[_name]
+    elif _host in SUBDOMAINS:
         _b['url'] = f'https://{_host}{HOST_SUFFIX}/'
 
 CAT_ORDER = ['看 / Visual', '玩 / Play', '做 / Tool', '查 / Data']

@@ -25,7 +25,6 @@ chamonix-ski-sim
 cinderwatch
 client-dashboard
 cloud-storage
-codevember-2026
 codevember-2026-mrdoob
 curllmooha
 cz5
