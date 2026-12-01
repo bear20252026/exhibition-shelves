@@ -18,6 +18,25 @@ for _b in BOOKS:
     _b['kind'] = _s.get('kind', '') or 'shelf'
     _b['note'] = _s.get('note', '')
 
+# 每件作品一个子域名(2026-12 起)。服务器上 /opt/sites/hosts/<作品> 是软链,
+# 名单存在 data/subdomains.txt;命中名单的卡片直接指到 https://<作品>.cloudbear.cloud/,
+# 不在名单里的条目保持 sources.csv 里的 url(外部参考作品、或多件合一的整架入口)。
+HOST_SUFFIX = '.cloudbear.cloud'
+SUBDOMAINS = set()
+_SD = OUT / 'data/subdomains.txt'
+if _SD.exists():
+    SUBDOMAINS = {ln.strip() for ln in _SD.read_text(encoding='utf-8').splitlines() if ln.strip()}
+# id 与服务器目录名不一致的两件,显式写死
+SUBDOMAIN_ALIASES = {
+    'day-in-day-in': 'zoom1',
+    'codevember-2026': 'codevember-2026-mrdoob',
+}
+for _b in BOOKS:
+    _name = _b['id'].split(':', 1)[-1]
+    _host = SUBDOMAIN_ALIASES.get(_name, _name)
+    if _host in SUBDOMAINS:
+        _b['url'] = f'https://{_host}{HOST_SUFFIX}/'
+
 CAT_ORDER = ['看 / Visual', '玩 / Play', '做 / Tool', '查 / Data']
 CAT_META = {
     '看 / Visual': ('看', 'Visual', '观看、漫游、欣赏', 'scene'),
