@@ -5,7 +5,6 @@ aetheria
 aetheria-panorama
 aetherwick-dormitory
 ai-portals
-ai-talk-radio
 alphaqubit
 amara-dashboard
 anywhere
@@ -21,12 +20,12 @@ boo-mas
 building-configurator-threejs
 canyon-circuit
 carrot-defense
-cathedral-walk
 chaco-canyon
 chamonix-ski-sim
 cinderwatch
 client-dashboard
 cloud-storage
+codevember-2026
 codevember-2026-mrdoob
 curllmooha
 cz5
@@ -76,7 +75,6 @@ koerner-hall
 koi-cloud-sea
 koi-cloud-sea-stylized
 koi-garden
-lamborghini-fl3
 lamplighter
 light-color-dance
 limonaia

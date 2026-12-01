@@ -29,7 +29,6 @@ if _SD.exists():
 # id 与服务器目录名不一致的两件,显式写死
 SUBDOMAIN_ALIASES = {
     'day-in-day-in': 'zoom1',
-    'codevember-2026': 'codevember-2026-mrdoob',
 }
 for _b in BOOKS:
     _name = _b['id'].split(':', 1)[-1]

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-30T17:25:31-08:00",
+  "generated": "2026-11-30T18:21:15-08:00",
   "owner": "bear20252026",
   "counts": {
-    "total": 161,
+    "total": 158,
     "own": 138,
     "references": 1,
-    "shelf": 22,
-    "workshop": 23,
+    "shelf": 21,
+    "workshop": 21,
     "offline": 0,
     "reference": 1,
     "categories": 4,
-    "看 / Visual": 89,
+    "看 / Visual": 87,
     "玩 / Play": 43,
-    "做 / Tool": 27,
+    "做 / Tool": 26,
     "查 / Data": 2
   },
   "palette": {
@@ -270,17 +270,6 @@
       "emoji": "🟦"
     },
     {
-      "id": "paper:cathedral-walk",
-      "title": "Cathedral Walk",
-      "category": "看 / Visual",
-      "subcategory": "作品",
-      "lang": "",
-      "desc": "A first-person walk down a reconstructed cathedral nave — stone, glass, time of day — in plain three.js.",
-      "tags": "three.js；no build；walk",
-      "color": "#96548A",
-      "emoji": "🟪"
-    },
-    {
       "id": "paper:little-prince",
       "title": "The Little Prince",
       "category": "看 / Visual",
@@ -409,17 +398,6 @@
       "lang": "",
       "desc": "A children's art-studio class notebook: today's lessons, a weekly timetable, young-artist profiles, roll call, lesson balances and a small artwork wall.",
       "tags": "React 19；tRPC in-page；6 languages",
-      "color": "#46688C",
-      "emoji": "🟦"
-    },
-    {
-      "id": "paper:ai-talk-radio",
-      "title": "AI Talk Radio",
-      "category": "做 / Tool",
-      "subcategory": "作品",
-      "lang": "",
-      "desc": "A radio-studio desk: type a prompt, shape a show rundown, choose voices and music, and listen to a generated broadcast. The shelf cut opens the console; generation needs its server.",
-      "tags": "React；radio；studio",
       "color": "#46688C",
       "emoji": "🟦"
     },
@@ -772,17 +750,6 @@
       "lang": "",
       "desc": "Toronto's Koerner Hall as a 3D acoustic model: a c. 1780 Stein-Schule fortepiano, five period recordings and seat-by-seat listening across 1,135 seats.",
       "tags": "three.js；acoustics；fortepiano",
-      "color": "#96548A",
-      "emoji": "🟪"
-    },
-    {
-      "id": "paper:lamborghini-fl3",
-      "title": "Lamborghini FL3 — Bench Study",
-      "category": "看 / Visual",
-      "subcategory": "作品",
-      "lang": "",
-      "desc": "The air-cooled three-cylinder diesel from the 1961 Lamborghini 2R, as a running bench study: four views, live instruments, four blueline drawings. Turn the key and it catches.",
-      "tags": "three.js；engine；one file",
       "color": "#96548A",
       "emoji": "🟪"
     },
