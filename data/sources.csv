@@ -10,7 +10,8 @@
 09,paper:atx-bench-build,ATX — Bench Build Study,看 / Visual,view,atx-bench-build,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/atx-bench-build/,Paper 原分类：object；按“用户主要动作”重判。
 10,frontier7:jellyfish,Aurelia,看 / Visual,view-2,jellyfish/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/jellyfish/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
 11,paper:castle-cinematic,Castle Cinematic,看 / Visual,paper-widgets,castle-cinematic,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/castle-cinematic,
-13,paper:chaco-canyon,Chaco Canyon,看 / Visual,view,chaco-canyon,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/chaco-canyon/,Paper 原分类：scene；按“用户主要动作”重判。
+12,paper:chaco-canyon,Chaco Canyon,看 / Visual,view,chaco-canyon,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/chaco-canyon/,Paper 原分类：scene；按“用户主要动作”重判。
+13,view2:chladni-lily,Chladni Lily,看 / Visual,view-2,chladni-lily,bear20252026,shelf,shelf,0,2026-12-05,https://bear20252026.github.io/view-2/chladni-lily/,单文件 WebGL2 点云艺术 + HyperFrames 影片(video/)。
 14,codevember:codevember-2026,Codevember 2026,看 / Visual,codevember-2026,codevember-2026,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/codevember-2026/,
 15,paper:codevember-2026-mrdoob,Codevember 2026 — mr.doob,看 / Visual,view,codevember-2026-mrdoob,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/codevember-2026-mrdoob/,
 16,zoom1:day-in-day-in,"Day In, Day In",看 / Visual,view,zoom1,bear20252026,shelf,shelf,0,2026-11-27,https://bear20252026.github.io/view/zoom1/,可欣赏：从 bear20252026/zoom1 的 fork 部署；滚动向内漫游。
@@ -39,121 +40,121 @@
 39,paper:koi-garden,Koi Garden,看 / Visual,view,koi-garden,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/koi-garden/,Paper 原分类：scene；按“用户主要动作”重判。
 40,paper:koi-cloud-sea,Koi of the Cloud Sea,看 / Visual,view,koi-cloud-sea,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/koi-cloud-sea/,Paper 原分类：scene；按“用户主要动作”重判。
 41,paper:koi-cloud-sea-stylized,Koi of the Cloud Sea — Stylized,看 / Visual,view,koi-cloud-sea-stylized,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/koi-cloud-sea-stylized/,Paper 原分类：scene；按“用户主要动作”重判。
-43,frontier7:limonaia,Limonaia,看 / Visual,view-2,limonaia/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/limonaia/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-44,paper:lumen-isles,Lumen Isles,看 / Visual,view,lumen-isles,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/lumen-isles/,
-45,paper:lumiloom,Lumiloom,看 / Visual,view,lumiloom,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lumiloom/,Paper 原分类：scene；按“用户主要动作”重判。
-46,paper:lumina-festival,Lumina Festival,看 / Visual,view,lumina-festival,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lumina-festival/,Paper 原分类：page；按“用户主要动作”重判。
-47,paper:e-commerce-landing-page,Material Flask,看 / Visual,view,e-commerce-landing-page,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/e-commerce-landing-page/,Paper 原分类：page；按“用户主要动作”重判。
-48,frontier7:mnt-reform,MNT Reform,看 / Visual,view-2,mnt-reform/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/mnt-reform/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-49,paper:mochi-puff,Mochi-Puff,看 / Visual,view,mochi-puff,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/mochi-puff/,Paper 原分类：object；按“用户主要动作”重判。
-50,frontier7:moonshot-concept-r,MOONSHOT Concept R,看 / Visual,view-2,moonshot-concept-r/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/moonshot-concept-r/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-51,frontier7:ev7-helmet,Moonshot EV-7,看 / Visual,view-2,ev7-helmet/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/ev7-helmet/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-52,paper:nautilus-nx-12,Nautilus NX-12,看 / Visual,view,nautilus-nx-12,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/nautilus-nx-12/,Paper 原分类：object；按“用户主要动作”重判。
-53,frontier7:open-sea-webgpu,Open Sea,看 / Visual,view-2,open-sea-webgpu/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/open-sea-webgpu/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-54,games:ai-portals,Portals,看 / Visual,view-2,ai-portals,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/view-2/ai-portals/,
-55,paper:prism,Prism,看 / Visual,view,prism,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/prism/,Paper 原分类：scene；按“用户主要动作”重判。
-56,frontier7:r4360,R-4360 Wasp Major,看 / Visual,view-2,r4360/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/r4360/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-57,paper:rain-alley-source,Rain Alley — Source Layer,看 / Visual,view,rain-alley-source,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/rain-alley-source/,Paper 原分类：scene；按“用户主要动作”重判。
-58,paper:rain-waltz,Rain Waltz,看 / Visual,view,rain-waltz,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/rain-waltz/,Paper 原分类：scene；按“用户主要动作”重判。
-59,games:raytraced-map,raytraced-map,看 / Visual,view-2,raytraced-map,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/raytraced-map/,地图渲染器，主动作是“看”。
-60,paper:ribodeck,Ribodeck,看 / Visual,view,ribodeck,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/ribodeck/,
-61,paper:rose-garden,Rose Garden,看 / Visual,view,rose-garden,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/rose-garden/,Paper 原分类：scene；按“用户主要动作”重判。
-62,paper:vinyl-archive-early,Sable — Archive Wall,看 / Visual,view,vinyl-archive-early,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/vinyl-archive-early/,Paper 原分类：object；按“用户主要动作”重判。
-63,paper:vinyl-archive,Sable — Disc Archive,看 / Visual,view,vinyl-archive,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vinyl-archive/,Paper 原分类：object；按“用户主要动作”重判。
-64,paper:blossom-valley,Sakura Storm Valley,看 / Visual,view,blossom-valley,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/blossom-valley/,Paper 原分类：scene；按“用户主要动作”重判。
-65,paper:saltus-sx8,Saltus SX-8,看 / Visual,view,saltus-sx8,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/saltus-sx8/,Paper 原分类：object；按“用户主要动作”重判。
-66,paper:seam-transitions,Seam Transitions,看 / Visual,view,seam-transitions,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/seam-transitions/,Paper 原分类：widget；按“用户主要动作”重判。
-67,paper:seraphina-frostweaver,Seraphina — The Frostweaver,看 / Visual,view,seraphina-frostweaver,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/seraphina-frostweaver/,Paper 原分类：object；按“用户主要动作”重判。
-68,paper:slop-newyork,Slop New York,看 / Visual,view,slop-newyork,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/slop-newyork/,Paper 原分类：scene；按“用户主要动作”重判。
-69,games:smallsf,smallsf,看 / Visual,view-2,smallsf,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/smallsf/,城市站点漫游，主动作是“看”。
-70,paper:splat-fashion,Splat Fashion,看 / Visual,view,splat-fashion,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/splat-fashion/,Paper 原分类：object；按“用户主要动作”重判。
-71,paper:starship-flight,Starship Flight Study,看 / Visual,view,starship-flight,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/starship-flight/,Paper 原分类：object；按“用户主要动作”重判。
-72,paper:sunny-well,Sunny Well,看 / Visual,view,sunny-well,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/sunny-well/,Paper 原分类：scene；按“用户主要动作”重判。
-73,paper:aetherwick-dormitory,The Dormitory,看 / Visual,view,aetherwick-dormitory,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/aetherwick-dormitory/,Paper 原分类：scene；按“用户主要动作”重判。
-75,paper:golden-line,The Golden Line,看 / Visual,view,golden-line,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/golden-line/,
-76,paper:ivory-sanctuary,The Ivory Sanctuary,看 / Visual,view,ivory-sanctuary,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/ivory-sanctuary/,Paper 原分类：scene；按“用户主要动作”重判。
-77,paper:lamplighter,The Lamplighter,看 / Visual,view,lamplighter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lamplighter/,Paper 原分类：scene；按“用户主要动作”重判。
-78,paper:little-prince,The Little Prince,看 / Visual,view,little-prince,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/little-prince/,Paper 原分类：object；按“用户主要动作”重判。
-79,paper:sunlit-crown,The Sunlit Crown,看 / Visual,view,sunlit-crown,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/sunlit-crown/,Paper 原分类：scene；按“用户主要动作”重判。
-80,paper:vessel-threejs-showcase,The Vessel — Procedural Showcase,看 / Visual,view,vessel-threejs-showcase,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vessel-threejs-showcase/,Paper 原分类：object；按“用户主要动作”重判。
-81,paper:vinyl-player,Vinyl — Record Player,看 / Visual,view,vinyl-player,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vinyl-player/,Paper 原分类：object；按“用户主要动作”重判。
-82,paper:webgl-bulge-effect,WebGL Bulge Effect,看 / Visual,view,webgl-bulge-effect,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/webgl-bulge-effect/,Paper 原分类：widget；按“用户主要动作”重判。
-83,paper:westbrook-central,Westbrook Central,看 / Visual,view,westbrook-central,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/westbrook-central/,Paper 原分类：scene；按“用户主要动作”重判。
-84,frontier7:light-color-dance,光色之舞,看 / Visual,view-2,light-color-dance/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/light-color-dance/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-85,frontier7:gringotts-lighting,古灵阁,看 / Visual,view-2,gringotts-lighting/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/gringotts-lighting/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-86,paper:wechat-unfolded,微信 unfolded,看 / Visual,view,wechat-unfolded,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/wechat-unfolded/,Paper 原分类：page；按“用户主要动作”重判。
-87,frontier7:sunset-collector,日落收藏家,看 / Visual,view-2,sunset-collector/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/sunset-collector/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-88,frontier7:tiffany-lamp,蒂凡尼彩绘玻璃台灯,看 / Visual,view-2,tiffany-lamp/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/tiffany-lamp/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-89,frontier7:cz5,长征五号,看 / Visual,view-2,cz5/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/cz5/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-90,paper:howls-moving-castle,"风起,城行 · Howl's Moving Castle",看 / Visual,view,howls-moving-castle,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/howls-moving-castle/,
-91,paper:argon-tennis,Argon Tennis,玩 / Play,play,argon-tennis,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/argon-tennis/,Paper 原分类：play；按“用户主要动作”重判。
-92,games:boardcraft,BoardCraft,玩 / Play,play,boardcraft,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/boardcraft/,
-93,games:boo-mas,boo-mas,玩 / Play,play,boo-mas,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/boo-mas/,按 Games 合集内实际体验分架。
-94,games:canyon-circuit,Canyon Circuit,玩 / Play,play,canyon-circuit,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/canyon-circuit/,
-95,paper:chamonix-ski-sim,Chamonix — Off-Piste,玩 / Play,play,chamonix-ski-sim,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/chamonix-ski-sim/,Paper 原分类：play；按“用户主要动作”重判。
-96,games:cinderwatch,cinderwatch,玩 / Play,play,cinderwatch,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/cinderwatch/,按 Games 合集内实际体验分架。
-97,games:curllmooha,curllmooha,玩 / Play,play,curllmooha,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/curllmooha/,可漫游草地世界，归 Play 但注明无输赢。
-98,paper:dusk-patrol,Dusk Patrol,玩 / Play,play,dusk-patrol,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/dusk-patrol/,Paper 原分类：play；按“用户主要动作”重判。
-99,paper:dusk-patrol-source-cut,Dusk Patrol — Source Cut,玩 / Play,play,dusk-patrol-source-cut,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/dusk-patrol-source-cut/,Paper 原分类：play；按“用户主要动作”重判。
-100,paper:ensemble,Ensemble,玩 / Play,play,ensemble,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/ensemble/,Paper 原分类：play；按“用户主要动作”重判。
-101,frontier7:goodluck-bobing,Goodluck,玩 / Play,play,goodluck-bobing/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/goodluck-bobing/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-102,games:gtashenzhen,gtashenzhen,玩 / Play,play,gtashenzhen,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/gtashenzhen/,按 Games 合集内实际体验分架。
-103,games:horizon-drive,Horizon Drive,玩 / Play,play,horizon-drive,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/horizon-drive/,
-104,paper:jelly-zoo,Jelly Zoo,玩 / Play,play,jelly-zoo,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/jelly-zoo/,Paper 原分类：play；按“用户主要动作”重判。
-105,games:knockbox,knockbox,玩 / Play,play,knockbox,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/knockbox/,按 Games 合集内实际体验分架。
-106,games:littlecity,littlecity,玩 / Play,play,littlecity,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/littlecity/,按 Games 合集内实际体验分架。
-107,paper:minionslab,Minion Lab,玩 / Play,play,minionslab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/minionslab/,Paper 原分类：play；按“用户主要动作”重判。
-108,games:neon-alley-brawl,Neon Alley Brawl,玩 / Play,games,neon-alley-brawl,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/neon-alley-brawl,
-109,games:oil-paint,Oil Paint,玩 / Play,play,oil-paint,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/oil-paint/,
-110,games:paintgrab,Paint Grab 圈地大作战,玩 / Play,play,paintgrab,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/paintgrab/,
-111,games:painted-valley,Painted Valley,玩 / Play,play,painted-valley,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/painted-valley/,
-112,paper:paper-snake,Paper Snake,玩 / Play,play,paper-snake,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/paper-snake/,Paper 原分类：play；按“用户主要动作”重判。
-113,paper:parking-bench,Parking Bench,玩 / Play,play,parking-bench,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/parking-bench/,Paper 原分类：play；按“用户主要动作”重判。
-114,games:pengpt,PengPT,玩 / Play,play,pengpt,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/pengpt/,PenGPT:浏览器手写/草图演示(权重 pengpt.npz 随页分段加载)。
-115,games:pet-the-cat,pet-the-cat,玩 / Play,play,pet-the-cat,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/pet-the-cat/,按 Games 合集内实际体验分架。
-116,paper:pixel-jazz,Pixel Jazz Band,玩 / Play,play,pixel-jazz,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/pixel-jazz/,Paper 原分类：play；按“用户主要动作”重判。
-117,paper:puzzlecard,Puzzle Card,玩 / Play,play,puzzlecard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/puzzlecard/,Paper 原分类：play；按“用户主要动作”重判。
-118,paper:qr-pet,QR Pet,玩 / Play,play,qr-pet,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/qr-pet/,Paper 原分类：play；按“用户主要动作”重判。
-119,paper:skyhoop-cup,Skyhoop Cup,玩 / Play,play,skyhoop-cup,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/skyhoop-cup/,Paper 原分类：play；按“用户主要动作”重判。
-120,paper:sparrow-sim,Sparrow,玩 / Play,play,sparrow-sim,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/sparrow-sim/,Paper 原分类：play；按“用户主要动作”重判。
-121,paper:starry-bam,Starry Bam — Counting Stars at Night,玩 / Play,play,starry-bam,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/starry-bam/,Paper 原分类：play；按“用户主要动作”重判。
-122,games:sugar-vs-ants,Sugar vs. Ants,玩 / Play,play,sugar-vs-ants,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/sugar-vs-ants/,
-123,paper:text-grow,Text Grow,玩 / Play,play,text-grow,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/text-grow/,Paper 原分类：widget；按“用户主要动作”重判。
-124,frontier7:timber-tower,TIMBER TOWER,玩 / Play,play,timber-tower/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/timber-tower/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-125,games:titan-6x6,titan-6x6,玩 / Play,play,titan-6x6,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/titan-6x6/,按 Games 合集内实际体验分架。
-126,paper:video-to-game,Video to Game,玩 / Play,play,video-to-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/video-to-game/,
-127,games:walking-block,Walking Block,玩 / Play,play,walking-block,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/walking-block/,
-128,paper:wizard-chess,Wizard Chess,玩 / Play,play,wizard-chess,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/wizard-chess/,Paper 原分类：play；按“用户主要动作”重判。
-129,paper:yarn-world,Yarn World,玩 / Play,play,yarn-world,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/yarn-world/,Paper 原分类：play；按“用户主要动作”重判。
-130,games:emberduel,余烬牌局,玩 / Play,games,emberduel,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/emberduel,
-131,paper:carrot-defense,保卫萝卜 · Carrot Defense,玩 / Play,play,carrot-defense,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/carrot-defense/,Paper 原分类：play；按“用户主要动作”重判。
-132,paper:huarongdao,华容道 · Klotski,玩 / Play,play,huarongdao,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/huarongdao/,Paper 原分类：play；按“用户主要动作”重判。
-133,games:faraway-game,远方,玩 / Play,play,faraway-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/faraway-game/,
-135,paper:alphaqubit,AlphaQubit,做 / Tool,tool,alphaqubit,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/alphaqubit/,Paper 原分类：data；按“用户主要动作”重判。
-136,paper:amara-dashboard,Amara,做 / Tool,tool,amara-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/amara-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-137,paper:aquarium-toggle,Aquarium Toggle,做 / Tool,tool,aquarium-toggle,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/aquarium-toggle/,Paper 原分类：widget；按“用户主要动作”重判。
-138,paper:audio-storybooks,Audio Storybooks,做 / Tool,tool,audio-storybooks,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/audio-storybooks/,Paper 原分类：page；按“用户主要动作”重判。
-139,paper:client-dashboard,Client Dashboard,做 / Tool,tool,client-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/client-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-140,games:facade-crafter,facade-crafter,做 / Tool,tool,facade-crafter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/facade-crafter/,店面生成器，主动作是“做”不是“玩”。
-141,paper:finance-dashboard,Finance Dashboard,做 / Tool,tool,finance-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/finance-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-142,paper:interactive-data-dashboard,Folio — Data Dashboard,做 / Tool,tool,interactive-data-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/interactive-data-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-143,paper:heart-lab,heart lab,做 / Tool,tool,heart-lab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/heart-lab/,Paper 原分类：widget；按“用户主要动作”重判。
-144,paper:night-dial,Night Dial,做 / Tool,tool,night-dial,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/night-dial/,Paper 原分类：widget；按“用户主要动作”重判。
-145,paper:orbend-dashboard,Orbend,做 / Tool,tool,orbend-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/orbend-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-146,paper:paper-widgets,Paper Widgets,做 / Tool,tool,paper-widgets,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/paper-widgets/,Paper 原分类：widget；按“用户主要动作”重判。
-147,paper:pip-login,Pip Login,做 / Tool,tool,pip-login,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/pip-login/,Paper 原分类：widget；按“用户主要动作”重判。
-148,ricoui:ricoui-blocks,RicoUI Blocks,做 / Tool,ricoui-blocks,ricoui-blocks,ricocc,shelf,shelf,0,2026-11-13,https://github.com/ricocc/ricoui-blocks,新加入：外部 MIT 组件库，按工具收架。
-149,paper:rollbank-dashboard,RollBank Dashboard,做 / Tool,tool,rollbank-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/rollbank-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-150,paper:expense-receipts-analytics,Shoebox — Spend Audit,做 / Tool,tool,expense-receipts-analytics,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/expense-receipts-analytics/,Paper 原分类：data；按“用户主要动作”重判。
-151,paper:room-style-visualizer,Space Lift — Room Visualizer,做 / Tool,tool,room-style-visualizer,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/room-style-visualizer/,Paper 原分类：object；按“用户主要动作”重判。
-152,paper:sundrel-metrics,Sundrel Metrics,做 / Tool,tool,sundrel-metrics,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/sundrel-metrics/,Paper 原分类：data；按“用户主要动作”重判。
-153,paper:building-configurator-threejs,VolumeCraft — Parametric Building Configurator,做 / Tool,tool,building-configurator-threejs,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/building-configurator-threejs/,Paper 原分类：object；按“用户主要动作”重判。
-154,paper:wechat-login,WeChat Login,做 / Tool,tool,wechat-login,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/wechat-login/,Paper 原分类：widget；按“用户主要动作”重判。
-155,paper:wetrust-console,WeTrust Console,做 / Tool,tool,wetrust-console,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/wetrust-console/,Paper 原分类：data；按“用户主要动作”重判。
-156,paper:yuanshan-crm,Yuanshan CRM,做 / Tool,tool,yuanshan-crm,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/yuanshan-crm/,Paper 原分类：data；按“用户主要动作”重判。
-157,paper:zemu-dashboard,Zemü Dashboard,做 / Tool,tool,zemu-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/zemu-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
-158,frontier7:cloud-storage,云储存,做 / Tool,tool,cloud-storage/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/cloud-storage/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
-159,paper:xiaolu-staff,小鹿美术 · 教务小本子,做 / Tool,tool,xiaolu-staff,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/xiaolu-staff/,Paper 原分类：data；按“用户主要动作”重判。
-160,paper:ming-ming-name,明名 · Ming Ming,做 / Tool,tool,ming-ming-name,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/ming-ming-name/,Paper 原分类：widget；按“用户主要动作”重判。
-161,paper:every-joule,Every Joule,查 / Data,data,every-joule,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/data/every-joule/,Paper 原分类：page；按“用户主要动作”重判。
-162,technohistogram:technohistogram,Technology Histomap,查 / Data,data,technohistogram,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/data/technohistogram/,
+42,frontier7:limonaia,Limonaia,看 / Visual,view-2,limonaia/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/limonaia/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+43,paper:lumen-isles,Lumen Isles,看 / Visual,view,lumen-isles,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/lumen-isles/,
+44,paper:lumiloom,Lumiloom,看 / Visual,view,lumiloom,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lumiloom/,Paper 原分类：scene；按“用户主要动作”重判。
+45,paper:lumina-festival,Lumina Festival,看 / Visual,view,lumina-festival,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lumina-festival/,Paper 原分类：page；按“用户主要动作”重判。
+46,paper:e-commerce-landing-page,Material Flask,看 / Visual,view,e-commerce-landing-page,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/e-commerce-landing-page/,Paper 原分类：page；按“用户主要动作”重判。
+47,frontier7:mnt-reform,MNT Reform,看 / Visual,view-2,mnt-reform/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/mnt-reform/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+48,paper:mochi-puff,Mochi-Puff,看 / Visual,view,mochi-puff,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/mochi-puff/,Paper 原分类：object；按“用户主要动作”重判。
+49,frontier7:moonshot-concept-r,MOONSHOT Concept R,看 / Visual,view-2,moonshot-concept-r/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/moonshot-concept-r/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+50,frontier7:ev7-helmet,Moonshot EV-7,看 / Visual,view-2,ev7-helmet/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/ev7-helmet/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+51,paper:nautilus-nx-12,Nautilus NX-12,看 / Visual,view,nautilus-nx-12,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/nautilus-nx-12/,Paper 原分类：object；按“用户主要动作”重判。
+52,frontier7:open-sea-webgpu,Open Sea,看 / Visual,view-2,open-sea-webgpu/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/open-sea-webgpu/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+53,games:ai-portals,Portals,看 / Visual,view-2,ai-portals,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/view-2/ai-portals/,
+54,paper:prism,Prism,看 / Visual,view,prism,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/prism/,Paper 原分类：scene；按“用户主要动作”重判。
+55,frontier7:r4360,R-4360 Wasp Major,看 / Visual,view-2,r4360/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/r4360/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+56,paper:rain-alley-source,Rain Alley — Source Layer,看 / Visual,view,rain-alley-source,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/rain-alley-source/,Paper 原分类：scene；按“用户主要动作”重判。
+57,paper:rain-waltz,Rain Waltz,看 / Visual,view,rain-waltz,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/rain-waltz/,Paper 原分类：scene；按“用户主要动作”重判。
+58,games:raytraced-map,raytraced-map,看 / Visual,view-2,raytraced-map,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/raytraced-map/,地图渲染器，主动作是“看”。
+59,paper:ribodeck,Ribodeck,看 / Visual,view,ribodeck,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/ribodeck/,
+60,paper:rose-garden,Rose Garden,看 / Visual,view,rose-garden,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/rose-garden/,Paper 原分类：scene；按“用户主要动作”重判。
+61,paper:vinyl-archive-early,Sable — Archive Wall,看 / Visual,view,vinyl-archive-early,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/vinyl-archive-early/,Paper 原分类：object；按“用户主要动作”重判。
+62,paper:vinyl-archive,Sable — Disc Archive,看 / Visual,view,vinyl-archive,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vinyl-archive/,Paper 原分类：object；按“用户主要动作”重判。
+63,paper:blossom-valley,Sakura Storm Valley,看 / Visual,view,blossom-valley,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/blossom-valley/,Paper 原分类：scene；按“用户主要动作”重判。
+64,paper:saltus-sx8,Saltus SX-8,看 / Visual,view,saltus-sx8,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/saltus-sx8/,Paper 原分类：object；按“用户主要动作”重判。
+65,paper:seam-transitions,Seam Transitions,看 / Visual,view,seam-transitions,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/seam-transitions/,Paper 原分类：widget；按“用户主要动作”重判。
+66,paper:seraphina-frostweaver,Seraphina — The Frostweaver,看 / Visual,view,seraphina-frostweaver,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/seraphina-frostweaver/,Paper 原分类：object；按“用户主要动作”重判。
+67,paper:slop-newyork,Slop New York,看 / Visual,view,slop-newyork,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/slop-newyork/,Paper 原分类：scene；按“用户主要动作”重判。
+68,games:smallsf,smallsf,看 / Visual,view-2,smallsf,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/smallsf/,城市站点漫游，主动作是“看”。
+69,paper:splat-fashion,Splat Fashion,看 / Visual,view,splat-fashion,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/splat-fashion/,Paper 原分类：object；按“用户主要动作”重判。
+70,paper:starship-flight,Starship Flight Study,看 / Visual,view,starship-flight,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/starship-flight/,Paper 原分类：object；按“用户主要动作”重判。
+71,paper:sunny-well,Sunny Well,看 / Visual,view,sunny-well,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/sunny-well/,Paper 原分类：scene；按“用户主要动作”重判。
+72,paper:aetherwick-dormitory,The Dormitory,看 / Visual,view,aetherwick-dormitory,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/aetherwick-dormitory/,Paper 原分类：scene；按“用户主要动作”重判。
+73,paper:golden-line,The Golden Line,看 / Visual,view,golden-line,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/golden-line/,
+74,paper:ivory-sanctuary,The Ivory Sanctuary,看 / Visual,view,ivory-sanctuary,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/ivory-sanctuary/,Paper 原分类：scene；按“用户主要动作”重判。
+75,paper:lamplighter,The Lamplighter,看 / Visual,view,lamplighter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/lamplighter/,Paper 原分类：scene；按“用户主要动作”重判。
+76,paper:little-prince,The Little Prince,看 / Visual,view,little-prince,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/little-prince/,Paper 原分类：object；按“用户主要动作”重判。
+77,paper:sunlit-crown,The Sunlit Crown,看 / Visual,view,sunlit-crown,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/sunlit-crown/,Paper 原分类：scene；按“用户主要动作”重判。
+78,paper:vessel-threejs-showcase,The Vessel — Procedural Showcase,看 / Visual,view,vessel-threejs-showcase,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vessel-threejs-showcase/,Paper 原分类：object；按“用户主要动作”重判。
+79,paper:vinyl-player,Vinyl — Record Player,看 / Visual,view,vinyl-player,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/vinyl-player/,Paper 原分类：object；按“用户主要动作”重判。
+80,paper:webgl-bulge-effect,WebGL Bulge Effect,看 / Visual,view,webgl-bulge-effect,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/view/webgl-bulge-effect/,Paper 原分类：widget；按“用户主要动作”重判。
+81,paper:westbrook-central,Westbrook Central,看 / Visual,view,westbrook-central,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/westbrook-central/,Paper 原分类：scene；按“用户主要动作”重判。
+82,frontier7:light-color-dance,光色之舞,看 / Visual,view-2,light-color-dance/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/light-color-dance/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+83,frontier7:gringotts-lighting,古灵阁,看 / Visual,view-2,gringotts-lighting/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/gringotts-lighting/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+84,paper:wechat-unfolded,微信 unfolded,看 / Visual,view,wechat-unfolded,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view/wechat-unfolded/,Paper 原分类：page；按“用户主要动作”重判。
+85,frontier7:sunset-collector,日落收藏家,看 / Visual,view-2,sunset-collector/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/sunset-collector/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+86,frontier7:tiffany-lamp,蒂凡尼彩绘玻璃台灯,看 / Visual,view-2,tiffany-lamp/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/tiffany-lamp/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+87,frontier7:cz5,长征五号,看 / Visual,view-2,cz5/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/view-2/cz5/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+88,paper:howls-moving-castle,"风起,城行 · Howl's Moving Castle",看 / Visual,view,howls-moving-castle,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/view/howls-moving-castle/,
+89,paper:argon-tennis,Argon Tennis,玩 / Play,play,argon-tennis,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/argon-tennis/,Paper 原分类：play；按“用户主要动作”重判。
+90,games:boardcraft,BoardCraft,玩 / Play,play,boardcraft,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/boardcraft/,
+91,games:boo-mas,boo-mas,玩 / Play,play,boo-mas,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/boo-mas/,按 Games 合集内实际体验分架。
+92,games:canyon-circuit,Canyon Circuit,玩 / Play,play,canyon-circuit,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/canyon-circuit/,
+93,paper:chamonix-ski-sim,Chamonix — Off-Piste,玩 / Play,play,chamonix-ski-sim,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/chamonix-ski-sim/,Paper 原分类：play；按“用户主要动作”重判。
+94,games:cinderwatch,cinderwatch,玩 / Play,play,cinderwatch,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/cinderwatch/,按 Games 合集内实际体验分架。
+95,games:curllmooha,curllmooha,玩 / Play,play,curllmooha,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/curllmooha/,可漫游草地世界，归 Play 但注明无输赢。
+96,paper:dusk-patrol,Dusk Patrol,玩 / Play,play,dusk-patrol,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/dusk-patrol/,Paper 原分类：play；按“用户主要动作”重判。
+97,paper:dusk-patrol-source-cut,Dusk Patrol — Source Cut,玩 / Play,play,dusk-patrol-source-cut,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/dusk-patrol-source-cut/,Paper 原分类：play；按“用户主要动作”重判。
+98,paper:ensemble,Ensemble,玩 / Play,play,ensemble,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/ensemble/,Paper 原分类：play；按“用户主要动作”重判。
+99,frontier7:goodluck-bobing,Goodluck,玩 / Play,play,goodluck-bobing/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/goodluck-bobing/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+100,games:gtashenzhen,gtashenzhen,玩 / Play,play,gtashenzhen,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/gtashenzhen/,按 Games 合集内实际体验分架。
+101,games:horizon-drive,Horizon Drive,玩 / Play,play,horizon-drive,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/horizon-drive/,
+102,paper:jelly-zoo,Jelly Zoo,玩 / Play,play,jelly-zoo,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/jelly-zoo/,Paper 原分类：play；按“用户主要动作”重判。
+103,games:knockbox,knockbox,玩 / Play,play,knockbox,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/knockbox/,按 Games 合集内实际体验分架。
+104,games:littlecity,littlecity,玩 / Play,play,littlecity,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/littlecity/,按 Games 合集内实际体验分架。
+105,paper:minionslab,Minion Lab,玩 / Play,play,minionslab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/minionslab/,Paper 原分类：play；按“用户主要动作”重判。
+106,games:neon-alley-brawl,Neon Alley Brawl,玩 / Play,games,neon-alley-brawl,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/neon-alley-brawl,
+107,games:oil-paint,Oil Paint,玩 / Play,play,oil-paint,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/oil-paint/,
+108,games:paintgrab,Paint Grab 圈地大作战,玩 / Play,play,paintgrab,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/paintgrab/,
+109,games:painted-valley,Painted Valley,玩 / Play,play,painted-valley,bear20252026,shelf,shelf,0,2026-11-28,https://bear20252026.github.io/play/painted-valley/,
+110,paper:paper-snake,Paper Snake,玩 / Play,play,paper-snake,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/paper-snake/,Paper 原分类：play；按“用户主要动作”重判。
+111,paper:parking-bench,Parking Bench,玩 / Play,play,parking-bench,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/parking-bench/,Paper 原分类：play；按“用户主要动作”重判。
+112,games:pengpt,PengPT,玩 / Play,play,pengpt,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/pengpt/,PenGPT:浏览器手写/草图演示(权重 pengpt.npz 随页分段加载)。
+113,games:pet-the-cat,pet-the-cat,玩 / Play,play,pet-the-cat,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/pet-the-cat/,按 Games 合集内实际体验分架。
+114,paper:pixel-jazz,Pixel Jazz Band,玩 / Play,play,pixel-jazz,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/pixel-jazz/,Paper 原分类：play；按“用户主要动作”重判。
+115,paper:puzzlecard,Puzzle Card,玩 / Play,play,puzzlecard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/puzzlecard/,Paper 原分类：play；按“用户主要动作”重判。
+116,paper:qr-pet,QR Pet,玩 / Play,play,qr-pet,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/qr-pet/,Paper 原分类：play；按“用户主要动作”重判。
+117,paper:skyhoop-cup,Skyhoop Cup,玩 / Play,play,skyhoop-cup,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/skyhoop-cup/,Paper 原分类：play；按“用户主要动作”重判。
+118,paper:sparrow-sim,Sparrow,玩 / Play,play,sparrow-sim,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/sparrow-sim/,Paper 原分类：play；按“用户主要动作”重判。
+119,paper:starry-bam,Starry Bam — Counting Stars at Night,玩 / Play,play,starry-bam,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/play/starry-bam/,Paper 原分类：play；按“用户主要动作”重判。
+120,games:sugar-vs-ants,Sugar vs. Ants,玩 / Play,play,sugar-vs-ants,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/sugar-vs-ants/,
+121,paper:text-grow,Text Grow,玩 / Play,play,text-grow,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/text-grow/,Paper 原分类：widget；按“用户主要动作”重判。
+122,frontier7:timber-tower,TIMBER TOWER,玩 / Play,play,timber-tower/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/timber-tower/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+123,games:titan-6x6,titan-6x6,玩 / Play,play,titan-6x6,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/titan-6x6/,按 Games 合集内实际体验分架。
+124,paper:video-to-game,Video to Game,玩 / Play,play,video-to-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/video-to-game/,
+125,games:walking-block,Walking Block,玩 / Play,play,walking-block,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/walking-block/,
+126,paper:wizard-chess,Wizard Chess,玩 / Play,play,wizard-chess,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/wizard-chess/,Paper 原分类：play；按“用户主要动作”重判。
+127,paper:yarn-world,Yarn World,玩 / Play,play,yarn-world,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/yarn-world/,Paper 原分类：play；按“用户主要动作”重判。
+128,games:emberduel,余烬牌局,玩 / Play,games,emberduel,bear20252026,shelf,shelf,0,2026-11-29,https://github.com/bear20252026/emberduel,
+129,paper:carrot-defense,保卫萝卜 · Carrot Defense,玩 / Play,play,carrot-defense,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/carrot-defense/,Paper 原分类：play；按“用户主要动作”重判。
+130,paper:huarongdao,华容道 · Klotski,玩 / Play,play,huarongdao,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/play/huarongdao/,Paper 原分类：play；按“用户主要动作”重判。
+131,games:faraway-game,远方,玩 / Play,play,faraway-game,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/play/faraway-game/,
+132,paper:alphaqubit,AlphaQubit,做 / Tool,tool,alphaqubit,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/alphaqubit/,Paper 原分类：data；按“用户主要动作”重判。
+133,paper:amara-dashboard,Amara,做 / Tool,tool,amara-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/amara-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+134,paper:aquarium-toggle,Aquarium Toggle,做 / Tool,tool,aquarium-toggle,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/aquarium-toggle/,Paper 原分类：widget；按“用户主要动作”重判。
+135,paper:audio-storybooks,Audio Storybooks,做 / Tool,tool,audio-storybooks,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/audio-storybooks/,Paper 原分类：page；按“用户主要动作”重判。
+136,paper:client-dashboard,Client Dashboard,做 / Tool,tool,client-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/client-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+137,games:facade-crafter,facade-crafter,做 / Tool,tool,facade-crafter,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/facade-crafter/,店面生成器，主动作是“做”不是“玩”。
+138,paper:finance-dashboard,Finance Dashboard,做 / Tool,tool,finance-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/finance-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+139,paper:interactive-data-dashboard,Folio — Data Dashboard,做 / Tool,tool,interactive-data-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/interactive-data-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+140,paper:heart-lab,heart lab,做 / Tool,tool,heart-lab,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/heart-lab/,Paper 原分类：widget；按“用户主要动作”重判。
+141,paper:night-dial,Night Dial,做 / Tool,tool,night-dial,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/night-dial/,Paper 原分类：widget；按“用户主要动作”重判。
+142,paper:orbend-dashboard,Orbend,做 / Tool,tool,orbend-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/orbend-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+143,paper:paper-widgets,Paper Widgets,做 / Tool,tool,paper-widgets,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/paper-widgets/,Paper 原分类：widget；按“用户主要动作”重判。
+144,paper:pip-login,Pip Login,做 / Tool,tool,pip-login,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/pip-login/,Paper 原分类：widget；按“用户主要动作”重判。
+145,ricoui:ricoui-blocks,RicoUI Blocks,做 / Tool,ricoui-blocks,ricoui-blocks,ricocc,shelf,shelf,0,2026-11-13,https://github.com/ricocc/ricoui-blocks,新加入：外部 MIT 组件库，按工具收架。
+146,paper:rollbank-dashboard,RollBank Dashboard,做 / Tool,tool,rollbank-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/rollbank-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+147,paper:expense-receipts-analytics,Shoebox — Spend Audit,做 / Tool,tool,expense-receipts-analytics,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/expense-receipts-analytics/,Paper 原分类：data；按“用户主要动作”重判。
+148,paper:room-style-visualizer,Space Lift — Room Visualizer,做 / Tool,tool,room-style-visualizer,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/room-style-visualizer/,Paper 原分类：object；按“用户主要动作”重判。
+149,paper:sundrel-metrics,Sundrel Metrics,做 / Tool,tool,sundrel-metrics,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/sundrel-metrics/,Paper 原分类：data；按“用户主要动作”重判。
+150,paper:building-configurator-threejs,VolumeCraft — Parametric Building Configurator,做 / Tool,tool,building-configurator-threejs,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/building-configurator-threejs/,Paper 原分类：object；按“用户主要动作”重判。
+151,paper:wechat-login,WeChat Login,做 / Tool,tool,wechat-login,bear20252026,workshop,workshop,0,,https://bear20252026.github.io/tool/wechat-login/,Paper 原分类：widget；按“用户主要动作”重判。
+152,paper:wetrust-console,WeTrust Console,做 / Tool,tool,wetrust-console,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/wetrust-console/,Paper 原分类：data；按“用户主要动作”重判。
+153,paper:yuanshan-crm,Yuanshan CRM,做 / Tool,tool,yuanshan-crm,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/yuanshan-crm/,Paper 原分类：data；按“用户主要动作”重判。
+154,paper:zemu-dashboard,Zemü Dashboard,做 / Tool,tool,zemu-dashboard,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/zemu-dashboard/,Paper 原分类：data；按“用户主要动作”重判。
+155,frontier7:cloud-storage,云储存,做 / Tool,tool,cloud-storage/index.html,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/cloud-storage/,Frontier VII 逐站分架；默认 Visual，工具/玩法单独标出。
+156,paper:xiaolu-staff,小鹿美术 · 教务小本子,做 / Tool,tool,xiaolu-staff,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/xiaolu-staff/,Paper 原分类：data；按“用户主要动作”重判。
+157,paper:ming-ming-name,明名 · Ming Ming,做 / Tool,tool,ming-ming-name,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/tool/ming-ming-name/,Paper 原分类：widget；按“用户主要动作”重判。
+158,paper:every-joule,Every Joule,查 / Data,data,every-joule,bear20252026,shelf,shelf,0,,https://bear20252026.github.io/data/every-joule/,Paper 原分类：page；按“用户主要动作”重判。
+159,technohistogram:technohistogram,Technology Histomap,查 / Data,data,technohistogram,bear20252026,shelf,shelf,0,2026-11-29,https://bear20252026.github.io/data/technohistogram/,
